@@ -1,3 +1,5 @@
+# 株式会社シオラボ
+
 私たちは オープンソースと塩尻に貢献する ソフトウェア会社です
 
 _We contribute to open source software and shiojiri._
