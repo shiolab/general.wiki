@@ -1,7 +1,5 @@
 # 株式会社シオラボ
 
-<img src="https://github.com/shiolab/general/blob/master/logo/shiolab_logo_trans3750*1786.png" width="300">
-
 私たちは オープンソースと塩尻に貢献する ソフトウェア会社です
 
 _We contribute to open source software and shiojiri._
