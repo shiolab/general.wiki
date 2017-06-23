@@ -82,8 +82,9 @@ https://shiolab.com/
 
 ***
 
-* [株式会社シオラボ会社案内PDF](株式会社シオラボについて)
+* [株式会社シオラボ会社案内PDF](wiki/シオラボ会社案内.pdf)
 
 
 * [株式会社シオラボ会社案内元ネタ](https://docs.google.com/a/shiolab.com/presentation/d/1MxGYINujEPQswd9rdsdAVWMcP_YLACvQHFYhVrrRtyI/edit?usp=sharing)
+
 * [アルバイト就業規則](アルバイト就業規則)
