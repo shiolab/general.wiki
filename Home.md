@@ -82,7 +82,7 @@ https://shiolab.com/
 
 ***
 
-* [株式会社シオラボ会社案内 PDF](https://github.com/shiolab/general/blob/master/%E3%82%B7%E3%82%AA%E3%83%A9%E3%83%9C%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85.pdf)
+* [株式会社シオラボ会社案内 PDF](https://github.com/shiolab/general/blob/master/shiolab_company_profile.pdf)
 
 * [株式会社シオラボ会社案内 GoogleDrive](https://docs.google.com/a/shiolab.com/presentation/d/1MxGYINujEPQswd9rdsdAVWMcP_YLACvQHFYhVrrRtyI/edit?usp=sharing)
 
