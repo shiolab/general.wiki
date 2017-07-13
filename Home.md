@@ -40,7 +40,7 @@ _We contribute to open source software and shiojiri._
 
 ## URL
 
-https://shiolab.com/
+https://www.shiolab.com/
 
 ## 設立
 
